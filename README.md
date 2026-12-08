@@ -1,5 +1,7 @@
 # Skilio — Product Launch Video (Remotion)
 
+https://github.com/user-attachments/assets/2ee08c82-7311-41b6-a7e1-d2b42a9e9949
+
 Programmatic 32-second `1080p` (`1920×1080`, `30 fps`) product launch video for **[Skilio](https://skilio.works)** (`ft_transcendence` capstone at 1337 / 42 Network), built with **React**, **TypeScript**, and **Remotion**.
 
 - **Download / Watch Render (`v1.0.0`):** [skilio-showcase.mp4 (GitHub Release)](https://github.com/DKOK01/skilio-video/releases/tag/v1.0.0)
