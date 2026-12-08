@@ -2,6 +2,8 @@
 
 Programmatic 32-second `1080p` (`1920×1080`, `30 fps`) product launch video for **[Skilio](https://skilio.works)** (`ft_transcendence` capstone at 1337 / 42 Network), built with **React**, **TypeScript**, and **Remotion**.
 
+- **Download / Watch Render (`v1.0.0`):** [skilio-showcase.mp4 (GitHub Release)](https://github.com/DKOK01/skilio-video/releases/tag/v1.0.0)
+
 ## Highlights
 - **Brand & Typography:** `#0A0E01` dark canvas, `#B8EF0D` lime accents, and `Geist` via `@remotion/google-fonts`.
 - **Custom Motion Components:**
