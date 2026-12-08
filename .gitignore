@@ -1,0 +1,10 @@
+node_modules
+.agents/
+skills-lock.json
+mp3/
+public/music.mp3
+*.mp4
+out/
+dist/
+.remotion/
+.DS_Store
